@@ -43,4 +43,4 @@ A checklist for launching a business website: content, SEO, security, mobile tes
 
 ## License
 
-MIT, see LICENSE.
+All rights reserved, see LICENSE.
